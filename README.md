@@ -7,7 +7,7 @@
 
 Repositorio **Docs-as-Code** donde documento, decisión a decisión, el diseño, despliegue y operación de una infraestructura privada de tipo Homelab bajo estándares de producción: **Administración de Sistemas, Segmentación de Redes, Arquitectura Zero Trust y prácticas DevOps**.
 
-> **Estado actual:** Fase de diseño y documentación arquitectónica. El repositorio evoluciona de forma incremental en paralelo a la serie técnica semanal *Crónicas de un Homelab en Producción*.
+> **Estado actual:** Proxmox VE 9.3-1 instalado y verificado sobre bare-metal en UEFI puro. En curso: sustitución de un HDD defectuoso detectado en la auditoría del Día 1 antes de aplicar el endurecimiento base del nodo.
 
 ---
 
@@ -52,6 +52,7 @@ flowchart LR
 | :--- | :--- | :--- | :--- |
 | [ADR-001](docs/adr/ADR-001-proxmox-ve9-igpu-passthrough.md) | Hipervisor Proxmox VE 9 y Passthrough de iGPU UHD 730 | Hipervisor | ✅ Aceptada |
 | [Guía BIOS F10](docs/guides/bios-gigabyte-b760m-proxmox-ve9.md) | Configuración 1x1 de BIOS Gigabyte B760M D3HP DDR4 para Proxmox VE 9 | Hardware / BIOS | ✅ Validada |
+| [Bitácora Día 1](docs/logs/01-hardware-bringup-proxmox-install.md) | Bring-up hardware, instalación Proxmox VE 9.3-1 y diagnóstico de HDD defectuoso | Operación / Día 1 | ✅ Documentada |
 
 Consulta el índice de decisiones en [docs/adr/README.md](docs/adr/README.md).
 
@@ -75,8 +76,10 @@ Consulta el índice de decisiones en [docs/adr/README.md](docs/adr/README.md).
 │   ├── adr/
 │   │   ├── README.md                                # Índice de decisiones de arquitectura
 │   │   └── ADR-001-proxmox-ve9-igpu-passthrough.md  # ADR-001: Proxmox VE 9 + iGPU UHD 730
-│   └── guides/
-│       └── bios-gigabyte-b760m-proxmox-ve9.md       # Configuración 1x1 de BIOS F10 para Proxmox VE 9
+│   ├── guides/
+│   │   └── bios-gigabyte-b760m-proxmox-ve9.md       # Configuración 1x1 de BIOS F10 para Proxmox VE 9
+│   └── logs/
+│       └── 01-hardware-bringup-proxmox-install.md   # Bitácora Día 1: bring-up, Proxmox 9.3 y diagnóstico HDD
 ├── .gitignore
 ├── LICENSE
 └── README.md
