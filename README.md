@@ -28,8 +28,9 @@ Este proyecto nace para diseñar, implementar y operar **esa capa de infraestruc
 | Componente | Especificación | Criterio de diseño |
 | :--- | :--- | :--- |
 | **CPU / iGPU** | Intel Core i5-14400 · UHD 730 | Aceleración por hardware con Quick Sync y OpenVINO mediante *PCIe Passthrough* hacia la VM de aplicaciones, evitando el consumo y coste de una GPU dedicada. |
-| **Placa base** | Gigabyte B760M D3HP DDR4 | Conectividad SATA y M.2 suficiente para segregar sistema operativo, almacenamiento de datos y copias de seguridad. |
+| **Placa base** | Gigabyte B760M D3HP DDR4 · BIOS F10 | Conectividad SATA y M.2 suficiente para segregar sistema operativo, almacenamiento de datos y copias de seguridad. |
 | **Memoria RAM** | 32 GB DDR4 | Capacidad dimensionada para hipervisor, contenedores LXC de red y una VM dedicada a contenedores. |
+| **Chasis, PSU y disipación** | FSP S110-B · 650 W · DeepCool AG300 G2 | Validación térmica a 58 °C máx. bajo carga y margen eléctrico sobrado para operación 24/7. |
 | **Hipervisor** | Proxmox VE 9 · Debian 13 Trixie | Hipervisor *bare-metal* Tipo 1 que aísla el plano de red en contenedores LXC no privilegiados del plano de aplicaciones en VM KVM. |
 
 ### Topología base
@@ -45,13 +46,14 @@ flowchart LR
 
 ---
 
-## 📐 Decisiones de Arquitectura
+## 📐 Decisiones de Arquitectura y Guías Técnicas
 
-| ID | Decisión | Área | Estado |
+| Documento | Descripción | Área | Estado |
 | :--- | :--- | :--- | :--- |
 | [ADR-001](docs/adr/ADR-001-proxmox-ve9-igpu-passthrough.md) | Hipervisor Proxmox VE 9 y Passthrough de iGPU UHD 730 | Hipervisor | ✅ Aceptada |
+| [Guía BIOS F10](docs/guides/bios-gigabyte-b760m-proxmox-ve9.md) | Configuración 1x1 de BIOS Gigabyte B760M D3HP DDR4 para Proxmox VE 9 | Hardware / BIOS | ✅ Validada |
 
-Consulta el índice completo en [docs/adr/README.md](docs/adr/README.md).
+Consulta el índice de decisiones en [docs/adr/README.md](docs/adr/README.md).
 
 ---
 
@@ -70,9 +72,11 @@ Consulta el índice completo en [docs/adr/README.md](docs/adr/README.md).
 ```text
 .
 ├── docs/
-│   └── adr/
-│       ├── README.md                                # Índice de decisiones de arquitectura
-│       └── ADR-001-proxmox-ve9-igpu-passthrough.md  # ADR-001: Proxmox VE 9 + iGPU UHD 730
+│   ├── adr/
+│   │   ├── README.md                                # Índice de decisiones de arquitectura
+│   │   └── ADR-001-proxmox-ve9-igpu-passthrough.md  # ADR-001: Proxmox VE 9 + iGPU UHD 730
+│   └── guides/
+│       └── bios-gigabyte-b760m-proxmox-ve9.md       # Configuración 1x1 de BIOS F10 para Proxmox VE 9
 ├── .gitignore
 ├── LICENSE
 └── README.md
