@@ -34,8 +34,8 @@
 | **Internal Graphics** | **Enabled** · evitar *Auto* | Garantiza que la iGPU Intel UHD 730 y `/dev/dri` sigan disponibles en modo *headless* sin monitor conectado, imprescindible para Quick Sync en LXC o VMs. |
 | **DVMT Pre-Allocated** | **128M** | Reserva un bloque inicial suficiente en memoria compartida para el *framebuffer* y la aceleración gráfica durante el arranque. |
 | **Above 4G Decoding** | **Enabled** | Habilita direccionamiento MMIO de 64 bits por encima de 4 GB para dispositivos PCIe modernos y virtualización gráfica. |
-| **Re-Size BAR Support** | **Enabled** | Permite a la CPU acceder de forma eficiente a regiones de memoria de dispositivos gráficos. Si en el futuro se añade *passthrough* de GPU dedicada y presenta conflictos, se revisará este ajuste. |
-| **Above 4GB MMIO BIOS Assignment** | **Disabled** · temporal para Ventoy | Se mantiene desactivado solo para el primer arranque con Ventoy, evitando conflictos de reserva de memoria UEFI al cargar la ISO. Tras instalar Proxmox se vuelve a evaluar. |
+| **Re-Size BAR Support** | **Disabled** | En iGPU Intel de 12ª a 14ª generación sobre bus raíz `00:02.0`, mantener Re-Size BAR activo suele provocar conflictos de reserva MMIO en BAR 2 al hacer *passthrough* hacia QEMU/OVMF sin ganancia medible en Quick Sync ni OpenVINO. |
+| **Above 4GB MMIO BIOS Assignment** | **Disabled** · permanente | Sin GPU dedicada de gran VRAM no aporta beneficio y reactivarlo tras la instalación puede reasignar regiones MMIO/PCIe y romper el arranque UEFI. |
 | **OnBoard LAN Controller** | **Enabled** | Mantiene activa la interfaz Ethernet Realtek GbE LAN de 1 Gbps integrada, soportada de forma nativa en Proxmox VE 9 mediante `r8169`. |
 | **Gigabyte Utilities Downloader** | **Disabled** | Impide que el firmware intente inyectar utilidades orientadas a Windows en el sistema. |
 | **SATA Configuration / VMD setup menu** | SATA **Enabled**, VMD **Disabled** · AHCI | Evita encapsular discos tras Intel VMD/RST, facilitando el acceso directo de Proxmox y la lectura limpia de telemetría S.M.A.R.T. |
@@ -45,7 +45,7 @@
 | Parámetro | Ruta | Valor | Motivo de elección |
 | :--- | :--- | :--- | :--- |
 | **VT-d** | `Settings → Miscellaneous` | **Enabled** | Activa la IOMMU de Intel para aislar DMA y habilitar *PCIe passthrough* hacia máquinas virtuales. |
-| **Native ASPM** | `Settings → Platform Power` | **Enabled** | Delega al kernel Linux la gestión del ahorro energético PCIe ASPM para reducir consumo en operación continua 24/7. |
+| **Native ASPM** | `Settings → Platform Power` | **Enabled** · vigilar con `r8169` | Delega al kernel Linux la gestión del ahorro energético PCIe ASPM para reducir consumo 24/7. En NICs Realtek con `r8169` se monitorizan errores AER o caídas de enlace; si aparecen, desactivar en BIOS o pasar `pcie_aspm=off`. |
 | **AC BACK** | `Settings → Platform Power` | **Always On** | Asegura el encendido automático del servidor al restablecerse la corriente tras un corte eléctrico. |
 
 ### 2.4. Arranque UEFI y Secure Boot · `Boot`
@@ -64,7 +64,8 @@ Comandos de solo lectura para confirmar desde la shell del hipervisor que el har
 ```bash
 ls /sys/firmware/efi
 grep -o vmx /proc/cpuinfo | head -n1
-dmesg | grep -i -e dmar -e iommu
+journalctl -k -b | grep -iE "dmar|iommu"
+ls /sys/bus/pci/devices/0000:00:02.0/iommu_group/devices/
 ls -la /dev/dri
 lspci -nnk | grep -iA3 ethernet
 ```
