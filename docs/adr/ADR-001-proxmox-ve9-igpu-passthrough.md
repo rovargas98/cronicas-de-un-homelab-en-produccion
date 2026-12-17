@@ -14,7 +14,7 @@ Se requiere un hipervisor bare-metal (Tipo 1) sobre hardware doméstico (`Intel 
 
 | Opción | Pros | Contras |
 | :--- | :--- | :--- |
-| **Proxmox VE 9 (KVM + LXC)** | Debian 13, ZFS nativo, `pve-firewall`, consola web, comunidad enorme | En nodo único hay que desactivar `corosync`/`pve-ha-*` |
+| **Proxmox VE 9 (KVM + LXC)** | Debian 13, ZFS nativo, `pve-firewall`, consola web, comunidad enorme | En nodo único conviene desactivar `pve-ha-lrm` y `pve-ha-crm`, manteniendo `pve-cluster`/`pmxcfs` activo; `corosync` ya permanece inactivo sin clúster |
 | **VMware ESXi** | Estándar clásico empresarial | Licenciamiento y soporte limitado para hardware de consumo |
 | **Docker directo en bare-metal** | Mínima sobrecarga | Sin aislamiento de kernel entre red crítica y aplicaciones |
 
@@ -36,8 +36,9 @@ flowchart LR
 ## 5. Consecuencias
 
 - ✅ **Positivas:** aislamiento real de kernel para Docker, arranque rápido de DNS/VPN y aceleración QSV y OpenVINO nativa.
-- ⚠️ **Negativas / riesgos:** al aislar `i915`/`xe`, la salida HDMI física se congela tras GRUB (mitigado con protocolo de rescate `modprobe.blacklist=vfio_pci`). Plan B: LXC con bind mount `/dev/dri`.
-- 🔁 **Reversibilidad:** alta (configuración aislada en GRUB/VFIO).
+- ⚠️ **Negativas / riesgos:** al aislar `i915`/`xe`, la salida HDMI física se congela tras GRUB. Para garantizar que el protocolo de rescate `modprobe.blacklist=vfio_pci` desde GRUB recupere realmente el vídeo local, el enlace se configura mediante `softdep i915 pre: vfio-pci` y `softdep xe pre: vfio-pci` en lugar de un `blacklist` duro. Plan B: LXC con *bind mount* de `/dev/dri`.
+- ⚖️ **Contorno de RAM y CPU:** al fijar `balloon=0` con *passthrough*, la RAM de la VM 200 queda bloqueada en memoria física desde el arranque; el disco de sistema del hipervisor usa `ext4`/LVM-Thin y los contenedores de red (`CT 101` y `CT 102`) reciben prioridad de planificación `cpuunits` superior a la VM 200 para evitar latencia en DNS/VPN durante cargas intensivas.
+- 🔁 **Reversibilidad:** alta, con configuración aislada en GRUB/VFIO.
 
 ---
 
