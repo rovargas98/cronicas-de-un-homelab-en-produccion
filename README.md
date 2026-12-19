@@ -53,6 +53,7 @@ flowchart LR
 | [ADR-001](docs/adr/ADR-001-proxmox-ve9-igpu-passthrough.md) | Hipervisor Proxmox VE 9 y Passthrough de iGPU UHD 730 | Hipervisor | ✅ Aceptada |
 | [Guía BIOS F10](docs/guides/bios-gigabyte-b760m-proxmox-ve9.md) | Configuración 1x1 de BIOS Gigabyte B760M D3HP DDR4 para Proxmox VE 9 | Hardware / BIOS | ✅ Validada |
 | [Bitácora Día 1](docs/logs/01-hardware-bringup-proxmox-install.md) | Bring-up hardware, instalación Proxmox VE 9.3-1 y diagnóstico de HDD defectuoso | Operación / Día 1 | ✅ Documentada |
+| [Base Documental y Bibliografía](docs/guides/bibliografia-y-base-documental.md) | Metodología de documentación oficial, flujo NotebookLM y bibliografía técnica previa a la Fase 2 | Documentación / Fase 1.5 | ✅ Compilada |
 
 Consulta el índice de decisiones en [docs/adr/README.md](docs/adr/README.md).
 
@@ -61,6 +62,7 @@ Consulta el índice de decisiones en [docs/adr/README.md](docs/adr/README.md).
 ## 🗺️ Hoja de ruta técnica
 
 - [x] **Fase 1 — Base sobre bare-metal:** Hardware, Proxmox VE 9, segmentación LXC/VM y *PCIe Passthrough* de iGPU — ver [ADR-001](docs/adr/ADR-001-proxmox-ve9-igpu-passthrough.md).
+- [x] **Fase 1.5 — Base documental y bibliografía técnica:** Compilación local de documentación oficial, adaptación para estudio asistido con NotebookLM y bibliografía de ingeniería previa a la Fase 2 — ver [Base Documental y Bibliografía](docs/guides/bibliografia-y-base-documental.md).
 - [ ] **Fase 2 — Acceso remoto y perímetro seguro:** Estrategia de conectividad privada sin exposición innecesaria hacia Internet.
 - [ ] **Fase 3 — Publicación HTTPS y control de acceso:** Capa centralizada de entrada, cifrado y gestión de identidad.
 - [ ] **Fase 4 — Almacenamiento y resiliencia:** Diseño de persistencia, rendimiento y continuidad ante fallos.
@@ -77,9 +79,11 @@ Consulta el índice de decisiones en [docs/adr/README.md](docs/adr/README.md).
 │   │   ├── README.md                                # Índice de decisiones de arquitectura
 │   │   └── ADR-001-proxmox-ve9-igpu-passthrough.md  # ADR-001: Proxmox VE 9 + iGPU UHD 730
 │   ├── guides/
+│   │   ├── bibliografia-y-base-documental.md        # Fase 1.5: metodología documental y bibliografía técnica
 │   │   └── bios-gigabyte-b760m-proxmox-ve9.md       # Configuración 1x1 de BIOS F10 para Proxmox VE 9
-│   └── logs/
-│       └── 01-hardware-bringup-proxmox-install.md   # Bitácora Día 1: bring-up, Proxmox 9.3 y diagnóstico HDD
+│   ├── logs/
+│   │   └── 01-hardware-bringup-proxmox-install.md   # Bitácora Día 1: bring-up, Proxmox 9.3 y diagnóstico HDD
+│   └── resources/                                   # Documentación oficial unificada en Markdown, guía oficial Proxmox VE y paquete NotebookLM
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -90,4 +94,5 @@ Consulta el índice de decisiones en [docs/adr/README.md](docs/adr/README.md).
 ## 🔒 Política de seguridad del repositorio
 
 - Este repositorio **nunca** contendrá credenciales, tokens, claves privadas, archivos `.env` reales ni información sensible de red o entornos corporativos.
+- Tampoco se distribuyen libros protegidos por derechos de autor; ese material permanece exclusivamente en el entorno local de estudio. Los archivos en `docs/resources/` corresponden únicamente a documentación oficial pública compilada en Markdown.
 - Las configuraciones publicadas en fases posteriores utilizarán exclusivamente plantillas sanitizadas como `.env.example` y dominios ficticios de documentación.

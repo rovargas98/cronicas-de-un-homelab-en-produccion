@@ -1,0 +1,89 @@
+{
+  "generated_at_utc": "2026-12-19T19:06:51Z",
+  "policy": "READ-ONLY SNAPSHOT CORPUS — do not hand-edit generated bundles; store ADRs, compose overrides and custom notes in a separate curated folder.",
+  "directory": "docs/resources",
+  "files": [
+    {
+      "file": "Authelia-docs.md",
+      "bytes": 482837,
+      "mtime_utc": "2026-12-19T18:56:06Z",
+      "sha256": "1584c344b7181022432acae9d01026f8070a43d7550fbef9e98fe5601795a1be",
+      "source": "https://github.com/authelia/authelia",
+      "ref": "v4.39.28",
+      "sha": "8da42b2348b0351c6284a2940a9c5eec3d4cd3fd",
+      "origin": "generated_unified_md"
+    },
+    {
+      "file": "Caddy-docs.md",
+      "bytes": 725942,
+      "mtime_utc": "2026-12-19T18:42:45Z",
+      "sha256": "7c0548a35eccb27bc4fecb93924d9a7af00230e62bf43f77ff25398edd73ad70",
+      "source": "https://github.com/caddyserver/website (src/docs/markdown/)",
+      "ref": "master",
+      "sha": null,
+      "origin": "generated_unified_md"
+    },
+    {
+      "file": "Docker-docs.md",
+      "bytes": 533991,
+      "mtime_utc": "2026-12-19T18:56:06Z",
+      "sha256": "3c6a621318edc8728d00352034ad19eb0cf182d989e694e6dda56d8da1a6e7ae",
+      "source": "https://docs.docker.com/llms-full.txt (direct .md URLs)",
+      "ref": "live",
+      "sha": null,
+      "md_skipped_html_fallback": 0,
+      "origin": "generated_unified_md"
+    },
+    {
+      "file": "Immich-docs.md",
+      "bytes": 131171,
+      "mtime_utc": "2026-12-19T18:56:06Z",
+      "sha256": "8e0b77c4ce82ff0b8bb2a7311f4f53caf6acf01b7a410d2c52d991c059196535",
+      "source": "https://github.com/immich-app/immich",
+      "ref": "v3.4.3",
+      "sha": "3cda48cf1587ab1d7bece6a52418bc78b4f98789",
+      "origin": "generated_unified_md"
+    },
+    {
+      "file": "Jellyfin-docs.md",
+      "bytes": 181055,
+      "mtime_utc": "2026-12-19T18:56:06Z",
+      "sha256": "719fa56e617ccb2a54d308395e2df2ddb1607c47dbd5dbe844151424143a57ca",
+      "source": "https://github.com/jellyfin/jellyfin.org",
+      "ref": "master",
+      "sha": "7516b5977bfc2d9d984fe3aea1061e7a93860182",
+      "origin": "generated_unified_md"
+    },
+    {
+      "file": "Restic-docs.md",
+      "bytes": 207233,
+      "mtime_utc": "2026-12-19T18:56:10Z",
+      "sha256": "f8aa8e33d742f9990aef4a4811be42c7ea0019a55bf2874f738dc9bf0087bf95",
+      "source": "https://github.com/restic/restic + https://github.com/restic/rest-server",
+      "ref": "v0.20.0 / v0.15.0",
+      "sha": "9c88ff768f10c192dc6a87619a65a16374080e33",
+      "converted_from": "reStructuredText (.rst) via pandoc -t gfm",
+      "origin": "generated_unified_md"
+    },
+    {
+      "file": "Tailscale-docs.md",
+      "bytes": 2614275,
+      "mtime_utc": "2026-12-19T18:34:46Z",
+      "sha256": "df0cec762004f39468632b9e7e1a4e40a0b871f9dd3096f46cdde7868a3c84c8",
+      "source": "pre-existing snapshot",
+      "ref": "unknown (pre-existing)",
+      "sha": null,
+      "origin": "pre_existing"
+    },
+    {
+      "file": "pve-admin-guide.pdf",
+      "bytes": 7241372,
+      "mtime_utc": "2026-12-19T17:55:46Z",
+      "sha256": "81acf4304ce70d1aee40ca5ccde830af94140a6125654b7a7c14e11b39ad4212",
+      "source": "Proxmox VE Administration Guide (pre-existing PDF)",
+      "ref": "unknown (pre-existing)",
+      "sha": null,
+      "origin": "pre_existing"
+    }
+  ]
+}
