@@ -37,19 +37,28 @@ Los siguientes títulos conforman la base bibliográfica consultada durante el d
 
 ---
 
-## 4. Documentación oficial primaria consultada
+## 4. Documentación oficial unificada disponible en el repositorio
 
-- **Proxmox VE Administration Guide:** Referencia oficial del hipervisor, gestión de almacenamiento, LXC no privilegiados, KVM y *PCIe Passthrough*.
-- **Tailscale Official Documentation:** Referencia completa sobre conectividad privada Zero Trust, *subnet routers*, ACLs y enrutamiento seguro.
-- **Docker Official Documentation:** Referencia oficial sobre Docker Engine, Compose, seguridad de contenedores y redes aisladas.
-- **Documentación oficial de servicios de fases siguientes:** Compilada localmente para preparar las Fases 2 a 5 conforme se vayan validando y documentando en sus respectivos ADRs.
+Como recurso abierto para la comunidad y cualquier persona que visite este portafolio, incluyo en [`docs/resources/`](../resources/) la compilación en archivo único Markdown de la documentación oficial de las principales herramientas del stack, lista para consulta offline o ingesta directa en NotebookLM:
+
+| Archivo | Tecnología | Uso recomendado |
+| :--- | :--- | :--- |
+| [Tailscale-docs.md](../resources/Tailscale-docs.md) | Tailscale | Consulta offline completa de conectividad Zero Trust, *subnet routers* y ACLs |
+| [Caddy-docs.md](../resources/Caddy-docs.md) | Caddy | Referencia de proxy inverso, TLS automático y Caddyfile |
+| [Docker-docs.md](../resources/Docker-docs.md) | Docker | Referencia de Docker Engine, Compose, redes y seguridad de contenedores |
+| [Authelia-docs.md](../resources/Authelia-docs.md) | Authelia | Referencia de autenticación multifactor, OIDC y control de acceso |
+| [Restic-docs.md](../resources/Restic-docs.md) | Restic | Referencia de copias de seguridad cifradas, deduplicadas y verificación |
+| [Jellyfin-docs.md](../resources/Jellyfin-docs.md) | Jellyfin | Referencia de servidor multimedia y aceleración por hardware |
+| [Immich-docs.md](../resources/Immich-docs.md) | Immich | Referencia de gestión fotográfica autoalojada y aceleración de inferencia |
+
+El manual oficial de **Proxmox VE Administration Guide** en PDF permanece en el entorno local junto con las notas privadas del proyecto.
 
 ---
 
 ## 5. Política de propiedad intelectual e higiene del repositorio
 
 - **Cero distribución de material protegido:** Ningún libro en formato PDF o EPUB se sube ni se subirá jamás a GitHub; su exclusión está garantizada mediante reglas explícitas en `.gitignore` en el entorno privado.
-- **Repositorio público ligero y trazable:** Tampoco se versionan copias masivas de documentación de terceros; este repositorio conserva únicamente decisiones de arquitectura, guías propias, bitácoras verificadas y referencias bibliográficas.
+- **Documentación oficial abierta y sin datos sensibles:** Los archivos incluidos en `docs/resources/` proceden exclusivamente de documentación pública oficial en Markdown y no contienen credenciales, direcciones IP privadas ni notas internas del proyecto.
 
 ---
 
