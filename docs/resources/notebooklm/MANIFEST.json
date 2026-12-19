@@ -1,0 +1,121 @@
+{
+  "generated_at_utc": "2026-12-19T19:29:01Z",
+  "target": "Google NotebookLM (consolidated UTF-8 Markdown sources)",
+  "sources_meta": {
+    "authelia": {
+      "repo": "https://github.com/authelia/authelia",
+      "ref": "v4.39.28",
+      "sha": "8da42b2348b0351c6284a2940a9c5eec3d4cd3fd",
+      "llms_index": "https://www.authelia.com/llms.txt"
+    },
+    "docker": {
+      "llms_index": "https://docs.docker.com/llms.txt",
+      "discovery_source": "https://docs.docker.com/llms-full.txt (excluded from final corpus to avoid duplication)",
+      "ref": "live",
+      "md_downloaded": 55,
+      "md_skipped_html_fallback": 0
+    },
+    "immich": {
+      "repo": "https://github.com/immich-app/immich",
+      "ref": "v3.4.3",
+      "sha": "3cda48cf1587ab1d7bece6a52418bc78b4f98789"
+    },
+    "jellyfin": {
+      "repo": "https://github.com/jellyfin/jellyfin.org",
+      "ref": "master",
+      "sha": "7516b5977bfc2d9d984fe3aea1061e7a93860182"
+    },
+    "restic": {
+      "repo": "https://github.com/restic/restic",
+      "ref": "v0.20.0",
+      "sha": "9c88ff768f10c192dc6a87619a65a16374080e33",
+      "converted_from": "reStructuredText (.rst) via pandoc -t gfm"
+    },
+    "rest_server": {
+      "repo": "https://github.com/restic/rest-server",
+      "ref": "v0.15.0",
+      "url": "https://raw.githubusercontent.com/restic/rest-server/v0.15.0/README.md"
+    },
+    "openzfs": {
+      "repo": "https://github.com/openzfs/openzfs-docs",
+      "ref": "master",
+      "sha": "2ae3b49d123baeda5523bfc9cc395437eb9b83d2",
+      "converted_from": "reStructuredText (.rst) via pandoc -t gfm"
+    },
+    "freebsd_zfs_handbook": {
+      "url": "https://raw.githubusercontent.com/freebsd/freebsd-doc/main/documentation/content/en/books/handbook/zfs/_index.adoc",
+      "ref": "main"
+    },
+    "nist_sp_800_207": {
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "license": "Public Domain (NIST)"
+    },
+    "nist_sp_800_190": {
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-190.pdf",
+      "license": "Public Domain (NIST)"
+    },
+    "tailscale_nat_traversal": {
+      "url": "https://tailscale.com/blog/how-nat-traversal-works"
+    }
+  },
+  "reference_indices": [
+    "reference/authelia-llms.txt",
+    "reference/docker-llms.txt"
+  ],
+  "notebooklm_sources": [
+    {
+      "file": "sources/authelia-oidc-mfa.md",
+      "bytes": 482921,
+      "words_approx": 53801,
+      "h1_count": 61,
+      "code_fences": 284,
+      "code_fences_balanced": true,
+      "sha256": "31fe9d78034f03d4ad3e588c368d4cf9fca0ff82862f25620f68576462c354b6"
+    },
+    {
+      "file": "sources/docker-hardening-compose.md",
+      "bytes": 533857,
+      "words_approx": 70094,
+      "h1_count": 118,
+      "code_fences": 1240,
+      "code_fences_balanced": true,
+      "sha256": "e13d90c9d454ef0b534255ff862e2796358b69af8f710e7fcea72fa7cae22ca3"
+    },
+    {
+      "file": "sources/immich-jellyfin-hw.md",
+      "bytes": 299092,
+      "words_approx": 36840,
+      "h1_count": 79,
+      "code_fences": 288,
+      "code_fences_balanced": true,
+      "sha256": "03e89f05fbf6af85009d1cbd914b4e946bac236f4c57250b679edd8899200cd2"
+    },
+    {
+      "file": "sources/restic-backups.md",
+      "bytes": 207350,
+      "words_approx": 29207,
+      "h1_count": 22,
+      "code_fences": 308,
+      "code_fences_balanced": true,
+      "sha256": "484908e78f782f524db0aaf4cd644e8af977a1dfaaca8e4d8f19d56115886bb4"
+    },
+    {
+      "file": "sources/zero-trust-containers-nat.md",
+      "bytes": 381689,
+      "words_approx": 53634,
+      "h1_count": 2,
+      "code_fences": 0,
+      "code_fences_balanced": true,
+      "sha256": "f9a8d70ecf7bf6fdd5d93d6984364dcab72f6f2a53675d3032ac9ab781511bee"
+    },
+    {
+      "file": "sources/zfs-openzfs-freebsd.md",
+      "bytes": 473982,
+      "words_approx": 68241,
+      "h1_count": 381,
+      "code_fences": 580,
+      "code_fences_balanced": true,
+      "sha256": "37e88830a7de23c4636384c3527423f7973864cdaf3ff68d0a1cb4302edcd63f"
+    }
+  ]
+}

@@ -50,8 +50,19 @@ Como recurso abierto para la comunidad y cualquier persona que visite este porta
 | [Restic-docs.md](../resources/Restic-docs.md) | Restic | Referencia de copias de seguridad cifradas, deduplicadas y verificación |
 | [Jellyfin-docs.md](../resources/Jellyfin-docs.md) | Jellyfin | Referencia de servidor multimedia y aceleración por hardware |
 | [Immich-docs.md](../resources/Immich-docs.md) | Immich | Referencia de gestión fotográfica autoalojada y aceleración de inferencia |
+| [pve-admin-guide.pdf](../resources/pve-admin-guide.pdf) | Proxmox VE | Guía oficial de administración del hipervisor, LXC, KVM y almacenamiento |
+| [MANIFEST.homelabdocu.json](../resources/MANIFEST.homelabdocu.json) | Manifiesto | Trazabilidad SHA-256, versiones y fuentes exactas de cada archivo |
 
-El manual oficial de **Proxmox VE Administration Guide** en PDF permanece en el entorno local junto con las notas privadas del proyecto.
+### Paquete listo para NotebookLM en `docs/resources/notebooklm/`
+
+Además de los archivos individuales, incluyo el paquete completo y reproducible adaptado para **Google NotebookLM** con su script generador [`fetch-docs.sh`](../resources/notebooklm/fetch-docs.sh), los índices de referencia y el manifiesto [`MANIFEST.json`](../resources/notebooklm/MANIFEST.json):
+
+- [`authelia-oidc-mfa.md`](../resources/notebooklm/sources/authelia-oidc-mfa.md) — OIDC, MFA y control de acceso con Authelia.
+- [`docker-hardening-compose.md`](../resources/notebooklm/sources/docker-hardening-compose.md) — Endurecimiento de Docker Engine y Compose.
+- [`immich-jellyfin-hw.md`](../resources/notebooklm/sources/immich-jellyfin-hw.md) — Aceleración por hardware y operación de Immich y Jellyfin.
+- [`restic-backups.md`](../resources/notebooklm/sources/restic-backups.md) — Copias de seguridad cifradas y deduplicadas con Restic y `rest-server`.
+- [`zero-trust-containers-nat.md`](../resources/notebooklm/sources/zero-trust-containers-nat.md) — Arquitectura Zero Trust NIST SP 800-207, seguridad de contenedores NIST SP 800-190 y *NAT traversal*.
+- [`zfs-openzfs-freebsd.md`](../resources/notebooklm/sources/zfs-openzfs-freebsd.md) — Documentación oficial de OpenZFS y manual ZFS de FreeBSD.
 
 ---
 

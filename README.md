@@ -83,7 +83,7 @@ Consulta el índice de decisiones en [docs/adr/README.md](docs/adr/README.md).
 │   │   └── bios-gigabyte-b760m-proxmox-ve9.md       # Configuración 1x1 de BIOS F10 para Proxmox VE 9
 │   ├── logs/
 │   │   └── 01-hardware-bringup-proxmox-install.md   # Bitácora Día 1: bring-up, Proxmox 9.3 y diagnóstico HDD
-│   └── resources/                                   # Documentación oficial unificada en Markdown lista para consulta o NotebookLM
+│   └── resources/                                   # Documentación oficial unificada en Markdown, guía oficial Proxmox VE y paquete NotebookLM
 ├── .gitignore
 ├── LICENSE
 └── README.md

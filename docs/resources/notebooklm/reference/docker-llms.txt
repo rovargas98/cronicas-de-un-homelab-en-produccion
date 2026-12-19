@@ -1,0 +1,161 @@
+# Docker Documentation
+
+Docker Documentation is the official Docker library of resources, manuals, and guides for building applications with containers and running AI agents in isolated sandboxes.
+
+Use this file as a generated discovery guide for the docs site. For the complete
+page index, use [llms-full.txt](https://docs.docker.com/llms-full.txt).
+
+> Docker Skills for AI coding agents: https://docs.docker.com/ai/skills/
+> MCP endpoint for structured agent access: https://ai-backend-service.docker.com/mcp
+> Bulk text corpus for offline indexing: https://docs.docker.com/llms-full.txt
+
+## Primary sections
+- [Documentation categories](https://docs.docker.com/c/): Find Docker documentation by task and product.
+  Markdown: https://docs.docker.com/c.md
+- [Get Docker](https://docs.docker.com/get-docker/): Choose Docker Desktop, Docker Sandboxes, or Docker Engine, install it, and check that it works.
+  Markdown: https://docs.docker.com/get-docker.md
+- [Reference](https://docs.docker.com/reference/): Find reference documentation for the Docker platform’s various APIs, CLIs, and file formats
+  Markdown: https://docs.docker.com/reference.md
+
+
+## Learn Docker
+
+- [Docker Learn](https://docs.docker.com/learn/): Tutorials and learning paths.
+
+## Product documentation
+
+
+### AI & agents
+
+
+
+- [Docker Sandboxes](https://docs.docker.com/sandboxes/): Run coding agents in isolated microVMs on your machine or in the cloud. Control which files, credentials, and network destinations your agent can use.
+
+
+- [Sandboxes CLI](https://docs.docker.com/sandboxes-cli/): Create and manage local and cloud sandboxes with the standalone sbx CLI. Docker Desktop isn't required.
+
+
+- [Sandboxes web console](https://docs.docker.com/sandboxes-web/): Launch a cloud sandbox in your browser and use its terminal to work with your agent.
+
+
+- [Sandboxes API and SDK](https://docs.docker.com/sandboxes-api/): Create local and cloud sandboxes and run commands from your application with the Go SDK or REST API.
+
+
+- [AI governance](https://docs.docker.com/ai-governance/): Control network, filesystem, and MCP access for local sandboxes. Manage organization-wide policies and review audit logs.
+
+
+- [Model Runner](https://docs.docker.com/ai/model-runner/): Learn how to use Docker Model Runner to manage and run AI models.
+
+
+- [Docker Agent](https://docs.docker.com/ai/docker-agent/): Docker Agent lets you build, orchestrate, and share AI agents that work together as a team.
+
+
+- [Gordon](https://docs.docker.com/ai/gordon/): AI assistant for Docker workflows - execute tasks, debug issues, and manage containers with intelligent assistance
+
+
+- [Docker Skills](https://docs.docker.com/ai/skills/): Use Docker's official skills to give compatible AI coding agents guidance for Docker tasks.
+
+### Application development
+
+
+
+- [Docker Desktop](https://docs.docker.com/desktop/): Explore Docker Desktop, what it has to offer, and its key features. Take the next step by downloading or find additional resources
+
+
+- [Docker Engine](https://docs.docker.com/engine/): Find a comprehensive overview of Docker Engine, including how to install, storage details, networking, and more
+
+
+- [Docker Build](https://docs.docker.com/build/): Get an overview of Docker Build to package and bundle your code and ship it anywhere
+
+
+- [Docker Compose](https://docs.docker.com/compose/): Learn how to use Docker Compose to define and run multi-container applications with this detailed introduction to the tool.
+
+
+- [Docker Extensions](https://docs.docker.com/extensions/): Add debugging, testing, security, and networking tools to Docker Desktop.
+
+
+- [Docker Offload](https://docs.docker.com/offload/): Find documentation on Docker Offload to help you offload containers to the cloud.
+
+
+- [Docker Build Cloud](https://docs.docker.com/build-cloud/): Find documentation on Docker Build Cloud to help you build your container images faster, both locally and in CI
+
+
+- [Testcontainers](https://docs.docker.com/testcontainers/): Learn how to use Testcontainers to run containers programmatically in your preferred programming language.
+
+
+- [Docker Scout](https://docs.docker.com/scout/): Get an overview on Docker Scout to proactively enhance your software supply chain security
+
+
+- [Docker Hardened Images](https://docs.docker.com/dhi/): Secure, minimal, and production-ready base images
+
+
+- [Docker Hub](https://docs.docker.com/docker-hub/): Get an overview on Docker Hub to find and share container images
+
+### Accounts & admin
+
+
+
+- [Accounts](https://docs.docker.com/accounts/): Manage Docker individual accounts and organization administration, including members, teams, and companies.
+
+
+
+- [Subscriptions & billing](https://docs.docker.com/subscription-billing/): Learn about Docker subscription plans, billing models, payment methods, invoices, usage, credits, taxes, and how to manage plan changes in Docker Home.
+
+
+- [Security](https://docs.docker.com/security/): Secure Docker accounts, manage access, and control membership for individuals and organizations in Docker Home.
+
+
+- [FAQs](https://docs.docker.com/faqs/): Frequently asked questions about Docker accounts, subscriptions, billing, and security.
+
+
+- [Release notes](https://docs.docker.com/platform-release-notes/): Learn about new features, bug fixes, and breaking changes for Docker accounts and admin features, including Docker Home, billing, security, and subscriptions.
+
+
+- [Support](https://docs.docker.com/support/): Find Docker support options, including paid subscription response times, the Support portal, Docker Desktop support scope, and community resources.
+
+
+- [Release lifecycle](https://docs.docker.com/release-lifecycle/): Describes the various stages of feature lifecycle from beta to GA.
+
+
+- [Deprecated products and features](https://docs.docker.com/retired/): Explore deprecated and retired Docker features, products, and open source
+projects, including details on transitioned tools and archived initiatives.
+
+
+
+## Reference entry points
+
+
+### CLI references
+
+- [docker](https://docs.docker.com/reference/cli/docker/): The base command for the Docker CLI.
+- [sbx](https://docs.docker.com/reference/cli/sbx/): Manage AI coding agent sandboxes.
+- [dockerd](https://docs.docker.com/reference/cli/dockerd/): The daemon command description and usage
+
+### APIs
+
+- [Registry API](https://docs.docker.com/reference/api/registry/latest/): Registry HTTP API reference, version 2.
+- [Docker Verified Publishers API](https://docs.docker.com/reference/api/dvp/latest/): Docker Verified Publishers HTTP API reference, version 1.1.0.
+- [Docker Engine API](https://docs.docker.com/reference/api/engine/): Learn how you can use Docker Engine API and SDKs in the language of your choice.
+- [Docker Hub API](https://docs.docker.com/reference/api/hub/latest/): Docker Hub HTTP API reference, version 2-beta.
+- [Extensions API Reference](https://docs.docker.com/reference/api/extensions-sdk/): Docker extension API reference
+- [Docker Sandboxes API](https://docs.docker.com/reference/api/sandboxes/latest/): HTTP API reference for local and Cloud Docker Sandboxes.
+- [Docker AI Governance API](https://docs.docker.com/reference/api/ai-governance/latest/): HTTP API reference for managing Docker AI Governance policies and rules programmatically.
+- [Docker AI Governance Audit Logs API](https://docs.docker.com/reference/api/ai-governance-audit-logs/latest/): HTTP API reference for retrieving Docker AI Governance audit events programmatically.
+
+### File formats and build checks
+
+- [Dockerfile reference](https://docs.docker.com/reference/dockerfile/): Find all the available commands you can use in a Dockerfile and learn how to use them, including COPY, ARG, ENTRYPOINT, and more.
+- [Build checks](https://docs.docker.com/reference/build-checks/): BuildKit has built-in support for analyzing your build configuration based on a set of pre-defined rules for enforcing Dockerfile and building best practices.
+- [Compose file reference](https://docs.docker.com/reference/compose-file/): Find the latest recommended version of the Docker Compose file format for defining multi-container applications.
+
+### Security
+
+- [Post-quantum key exchange](https://docs.docker.com/reference/post-quantum-cryptography/): See which Docker products and endpoints support hybrid post-quantum key exchange, and check the connections and images you depend on.
+
+
+## Retrieval guidance
+
+- Prefer section landing pages above for navigation and scope selection.
+- For tutorials, getting started guides, and learning paths, use [Docker Learn](https://docs.docker.com/learn/).
+- Use [llms-full.txt](https://docs.docker.com/llms-full.txt) when you need the complete documentation corpus.
+- Use page-level markdown routes such as `https://docs.docker.com/engine/install.md` for clean per-page retrieval.
