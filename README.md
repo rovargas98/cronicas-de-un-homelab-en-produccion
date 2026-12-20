@@ -51,6 +51,7 @@ flowchart LR
 | Documento | Descripción | Área | Estado |
 | :--- | :--- | :--- | :--- |
 | [ADR-001](docs/adr/ADR-001-proxmox-ve9-igpu-passthrough.md) | Hipervisor Proxmox VE 9 y Passthrough de iGPU UHD 730 | Hipervisor | ✅ Aceptada |
+| [ADR-002](docs/adr/ADR-002-auditoria-manual-operativo-y-gobierno-docs-as-code.md) | Auditoría previa a producción, contrato operativo y gobierno Docs-as-Code | Gobierno / Docs-as-Code | ✅ Aceptada |
 | [Guía BIOS F10](docs/guides/bios-gigabyte-b760m-proxmox-ve9.md) | Configuración 1x1 de BIOS Gigabyte B760M D3HP DDR4 para Proxmox VE 9 | Hardware / BIOS | ✅ Validada |
 | [Bitácora Día 1](docs/logs/01-hardware-bringup-proxmox-install.md) | Bring-up hardware, instalación Proxmox VE 9.3-1 y diagnóstico de HDD defectuoso | Operación / Día 1 | ✅ Documentada |
 | [Base Documental y Bibliografía](docs/guides/bibliografia-y-base-documental.md) | Metodología de documentación oficial, flujo NotebookLM y bibliografía técnica previa a la Fase 2 | Documentación / Fase 1.5 | ✅ Compilada |
@@ -76,8 +77,9 @@ Consulta el índice de decisiones en [docs/adr/README.md](docs/adr/README.md).
 .
 ├── docs/
 │   ├── adr/
-│   │   ├── README.md                                # Índice de decisiones de arquitectura
-│   │   └── ADR-001-proxmox-ve9-igpu-passthrough.md  # ADR-001: Proxmox VE 9 + iGPU UHD 730
+│   │   ├── README.md                                                     # Índice de decisiones de arquitectura
+│   │   ├── ADR-001-proxmox-ve9-igpu-passthrough.md                       # ADR-001: Proxmox VE 9 + iGPU UHD 730
+│   │   └── ADR-002-auditoria-manual-operativo-y-gobierno-docs-as-code.md # ADR-002: auditoría previa y gobierno Docs-as-Code
 │   ├── guides/
 │   │   ├── bibliografia-y-base-documental.md        # Fase 1.5: metodología documental y bibliografía técnica
 │   │   └── bios-gigabyte-b760m-proxmox-ve9.md       # Configuración 1x1 de BIOS F10 para Proxmox VE 9
